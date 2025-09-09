@@ -1,0 +1,140 @@
+/* Payment Methods Container */
+.payment-methods-container {
+    padding: 30px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    color: #2c3e50;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    margin-top: 20px;
+  }
+  
+  .payment-methods-container h2 {
+    font-size: 32px;
+    color: #34495e;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  /* Payment Methods List */
+  .payment-methods-list {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .payment-methods-list h3 {
+    font-size: 24px;
+    color: #2980b9;
+    margin-bottom: 15px;
+  }
+  
+  .payment-method-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #ecf0f1;
+  }
+  
+  .method-details {
+    display: flex;
+    align-items: center;
+  }
+  
+  .method-type {
+    font-size: 18px;
+    color: #34495e;
+    margin-right: 10px;
+  }
+  
+  .method-last-four {
+    font-size: 16px;
+    color: #7f8c8d;
+  }
+  
+  .remove-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .remove-btn:hover {
+    background-color: #c0392b; /* Darker red on hover */
+  }
+  
+  /* Add New Method */
+  .add-new-method {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .add-new-method h3 {
+    font-size: 24px;
+    color: #16a085; /* Green */
+    margin-bottom: 20px;
+  }
+  
+  .add-new-method form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .add-new-method .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .add-new-method label {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  .add-new-method select,
+  .add-new-method input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #34495e;
+    margin-top: 5px;
+  }
+  
+  .add-btn {
+    background-color: #2980b9;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-btn:hover {
+    background-color: #3498db; /* Lighter blue on hover */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .payment-methods-container {
+      padding: 20px;
+    }
+  
+    .payment-methods-list,
+    .add-new-method {
+      padding: 20px;
+    }
+  }
+  

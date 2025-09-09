@@ -1,0 +1,194 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding-top: 50px; /* Adds spacing at the top */
+  }
+  
+  /* Navbar Styling */
+  nav {
+    width: 120%;
+    background-color: #333;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    margin-bottom: 60px; /* Increases space between the navbar and the forms */
+    border-bottom: 2px solid #007BFF; /* Adds a bottom border to the navbar */
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav li {
+    margin-right: 30px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  nav a:hover {
+    color: #007BFF;
+  }
+  
+  /* Main Container */
+  .user-account-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin-top: 100px; /* Adjusts the top margin */
+  }
+  
+  /* User Account Box */
+  .user-account {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1100px;
+    background-color: white;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 40px;
+    gap: 60px; /* Increases space between forms */
+    transition: all 0.3s ease;
+  }
+  
+  .user-account:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adds a subtle hover effect */
+  }
+  
+  /* Form Container */
+  .form-container {
+    width: 45%;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd; /* Light border around the form */
+  }
+  
+  h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 26px;
+    font-weight: bold;
+  }
+  
+  /* Adding spacing between the two forms */
+  .login-form {
+    margin-right: 50px; /* Adds more space between the login and register forms */
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Adds space between form elements */
+  }
+  
+  /* Input Fields */
+  form input {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+  }
+  
+  form input:focus {
+    outline: none;
+    border-color: #007BFF;
+    background-color: #fff; /* Input turns white when focused */
+  }
+  
+  form label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  /* Button */
+  form button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  form button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Adds a hover effect on the button */
+  }
+  
+  form button:active {
+    transform: translateY(1px); /* Button push effect on click */
+  }
+  
+  /* Links */
+  a {
+    color: #007BFF;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  p {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .user-account {
+      flex-direction: column;
+      gap: 40px;
+      padding: 30px;
+    }
+  
+    .form-container {
+      width: 100%;
+      padding: 25px;
+    }
+  
+    form button {
+      font-size: 14px;
+    }
+  
+    h2 {
+      font-size: 22px;
+    }
+  
+    nav {
+      margin-bottom: 20px;
+    }
+  }
+  

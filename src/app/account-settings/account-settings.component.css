@@ -1,0 +1,98 @@
+/* Account Settings Container */
+.account-settings-container {
+    padding: 30px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    margin-top: 20px;
+  }
+  
+  .account-settings-container h2 {
+    font-size: 32px;
+    color: #34495e;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  
+  .settings-section {
+    margin-bottom: 40px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .settings-section h3 {
+    font-size: 24px;
+    color: #16a085;
+    margin-bottom: 15px;
+  }
+  
+  .settings-section .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .settings-section label {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  .settings-section input[type="text"],
+  .settings-section input[type="email"],
+  .settings-section input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #34495e;
+    margin-top: 5px;
+  }
+  
+  .settings-section .notification-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .settings-section .notification-options label {
+    font-size: 16px;
+    color: #34495e;
+  }
+  
+  .save-btn {
+    background-color: #2980b9; /* Blue */
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .save-btn:hover {
+    background-color: #3498db; /* Lighter blue on hover */
+  }
+  
+  /* Responsive Design for Small Screens */
+  @media (max-width: 768px) {
+    .account-settings-container {
+      padding: 20px;
+    }
+  
+    .settings-section {
+      padding: 15px;
+    }
+  
+    .save-btn {
+      width: 100%;
+      padding: 12px;
+    }
+  }
+  

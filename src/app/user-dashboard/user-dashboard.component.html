@@ -1,0 +1,26 @@
+<div class="user-dashboard">
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar">
+    <ul>
+      <li><a routerLink="dashboard-overview" routerLinkActive="active">Dashboard Overview</a></li>
+      <li><a routerLink="library" routerLinkActive="active">Library</a></li>
+      <li><a routerLink="book-recommendations" routerLinkActive="active">Recommendations</a></li>
+      <li><a routerLink="recent-reads" routerLinkActive="active">Recent Reads</a></li>
+      <li><a routerLink="purchase-history" routerLinkActive="active">Purchase History</a></li>
+      <li><a routerLink="wishlist" routerLinkActive="active">Wishlist</a></li>
+      <li><a routerLink="book-reviews" routerLinkActive="active">Reviews</a></li>
+      <li><a routerLink="account-settings" routerLinkActive="active">Account Settings</a></li>
+      <li><a routerLink="order-tracking" routerLinkActive="active">Order Tracking</a></li>
+      <li><a routerLink="payment-methods" routerLinkActive="active">Payment Methods</a></li>
+      <li><a routerLink="reading-progress" routerLinkActive="active">Reading Progress</a></li>
+      <li><a routerLink="subscription-management" routerLinkActive="active">Subscription Management</a></li>
+      <li><a routerLink="social-sharing" routerLinkActive="active">Social Sharing</a></li>
+      <li><a routerLink="help-center" routerLinkActive="active">Help Center</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    <router-outlet></router-outlet> <!-- Dynamic Content -->
+  </div>
+</div>

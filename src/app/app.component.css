@@ -1,0 +1,121 @@
+/* Navbar container */
+nav {
+    background-color: #333; /* Dark background for navbar */
+    padding: 10px 20px;
+    border-radius: 5px; /* Rounded corners for navbar */
+  }
+  
+  /* Navbar list */
+  nav ul {
+    display: flex;
+    justify-content: center; /* Center the links */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Navbar list items */
+  nav li {
+    margin-right: 30px;
+    position: relative; /* For positioning of the underline effect */
+  }
+  
+  /* Navbar links */
+  nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #f0f0f0; /* Light grey font color */
+    font-family: 'Arial', sans-serif; /* Custom font */
+    font-weight: 500; /* Slightly bold text */
+    transition: all 0.3s ease; /* Smooth transition for hover effects */
+  }
+  
+  /* Navbar link hover effect */
+  nav a:hover {
+    color: #fff; /* White color on hover */
+    transform: scale(1.1); /* Slightly grow on hover */
+  }
+  
+  /* Underline effect on hover */
+  nav li::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #007BFF; /* Blue underline */
+    left: 0;
+    bottom: -5px; /* Positioned just below the link */
+    transition: width 0.3s ease;
+  }
+  
+  nav li:hover::after {
+    width: 100%; /* Full width on hover */
+  }
+  
+  /* Active link indication (if needed) */
+  nav a.active {
+    color: #007BFF;
+    font-weight: 600; /* Bold active link */
+  }
+  /* Navbar Styling */
+nav {
+    width: 100%;
+    background-color: #333;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between; /* Distribute space between elements */
+    align-items: center; /* Vertically align the content */
+  }
+  
+  nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav li {
+    margin-right: 30px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  nav a:hover {
+    color: #007BFF;
+  }
+  
+  /* Profile Link (User Account) */
+  .user-account-link a {
+    text-decoration: none;
+    font-size: 24px;
+    color: #fff;
+  }
+  
+  .user-account-link a:hover {
+    color: #007BFF; /* Profile emoji hover effect */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    nav ul {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    nav li {
+      margin-bottom: 15px;
+    }
+  }
+  

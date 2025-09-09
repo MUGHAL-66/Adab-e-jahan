@@ -1,0 +1,208 @@
+/* Library Container */
+.library-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #fff;
+}
+
+/* Headings */
+.library-container h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.library-container p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  width: 300px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-bar button {
+  margin-left: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #6c63ff, #5348d9);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.search-bar button:hover {
+  transform: scale(1.05);
+}
+
+/* Book Categories Dropdown */
+.book-categories {
+  margin-bottom: 30px;
+}
+
+.dropbtn {
+  background: #f4a261;
+  color: #fff;
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dropbtn:hover {
+  background: #e37222;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.8);
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  display: block;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Book List */
+.book-list {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.book-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.book-item:hover {
+  transform: scale(1.02);
+}
+
+.book-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.book-author {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.book-details-btn {
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #6c63ff, #5348d9);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.book-details-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Recommendations Section */
+.book-recommendations {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.recommended-book {
+  margin: 15px 0;
+}
+
+.recommended-book h4 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.recommended-book p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.recommended-book button {
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #f4a261, #e37222);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.recommended-book button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .library-container {
+    padding: 20px;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+
+  .book-list {
+    text-align: center;
+  }
+
+  .book-item {
+    text-align: center;
+  }
+}

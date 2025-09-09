@@ -1,0 +1,150 @@
+/* Order Tracking Container */
+.order-tracking-container {
+    padding: 30px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    color: #2c3e50;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    margin-top: 20px;
+  }
+  
+  .order-tracking-container h2 {
+    font-size: 32px;
+    color: #34495e;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .order-search {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .order-search h3 {
+    font-size: 24px;
+    color: #2980b9;
+    margin-bottom: 15px;
+  }
+  
+  .order-search .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .order-search label {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  .order-search input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #34495e;
+    margin-top: 5px;
+  }
+  
+  .track-btn {
+    background-color: #2980b9; /* Blue */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .track-btn:hover {
+    background-color: #3498db; /* Lighter blue on hover */
+  }
+  
+  /* Order Status Section */
+  .order-status {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .order-status h3 {
+    font-size: 24px;
+    color: #16a085; /* Green */
+    margin-bottom: 15px;
+  }
+  
+  .status-info {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 25px;
+  }
+  
+  .status-info p {
+    margin: 10px 0;
+  }
+  
+  .status-info .status-pending {
+    color: #e67e22; /* Orange */
+    font-weight: bold;
+  }
+  
+  /* Order Status Steps */
+  .status-steps {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .step {
+    text-align: center;
+    position: relative;
+  }
+  
+  .step-number {
+    width: 30px;
+    height: 30px;
+    background-color: #bdc3c7;
+    color: white;
+    border-radius: 50%;
+    line-height: 30px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .step p {
+    font-size: 14px;
+    color: #7f8c8d;
+  }
+  
+  .step.completed .step-number {
+    background-color: #2ecc71; /* Green */
+  }
+  
+  .step.current .step-number {
+    background-color: #2980b9; /* Blue */
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .order-tracking-container {
+      padding: 20px;
+    }
+  
+    .order-search,
+    .order-status {
+      padding: 20px;
+    }
+  
+    .step-number {
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+    }
+  }
+  

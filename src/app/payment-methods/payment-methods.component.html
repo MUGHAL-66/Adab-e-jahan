@@ -1,0 +1,54 @@
+<div class="payment-methods-container">
+    <h2>Payment Methods</h2>
+  
+    <div class="payment-methods-list">
+      <h3>Your Saved Payment Methods</h3>
+      <div class="payment-method-card">
+        <div class="method-details">
+          <span class="method-type">Visa</span>
+          <span class="method-last-four">**** 1234</span>
+        </div>
+        <button class="remove-btn">Remove</button>
+      </div>
+      <div class="payment-method-card">
+        <div class="method-details">
+          <span class="method-type">MasterCard</span>
+          <span class="method-last-four">**** 5678</span>
+        </div>
+        <button class="remove-btn">Remove</button>
+      </div>
+    </div>
+  
+    <div class="add-new-method">
+      <h3>Add a New Payment Method</h3>
+      <form>
+        <div class="form-group">
+          <label for="card-type">Card Type</label>
+          <select id="card-type" name="card-type">
+            <option value="visa">Visa</option>
+            <option value="mastercard">MasterCard</option>
+            <option value="americanexpress">American Express</option>
+            <option value="discover">Discover</option>
+          </select>
+        </div>
+  
+        <div class="form-group">
+          <label for="card-number">Card Number</label>
+          <input type="text" id="card-number" name="card-number" placeholder="Enter your card number" />
+        </div>
+  
+        <div class="form-group">
+          <label for="expiry-date">Expiry Date</label>
+          <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" />
+        </div>
+  
+        <div class="form-group">
+          <label for="cvv">CVV</label>
+          <input type="text" id="cvv" name="cvv" placeholder="Enter CVV" />
+        </div>
+  
+        <button type="submit" class="add-btn">Add Payment Method</button>
+      </form>
+    </div>
+  </div>
+  

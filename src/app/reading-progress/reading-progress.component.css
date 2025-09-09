@@ -1,0 +1,122 @@
+/* Reading Progress Container */
+.reading-progress-container {
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: #34495e;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 20px;
+}
+
+/* Book Progress Section */
+.book-progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.book-card {
+    display: flex;
+    align-items: center;
+}
+
+.book-cover {
+    width: 100px;
+    height: 150px;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+.book-info {
+    flex-grow: 1;
+}
+
+.book-title {
+    font-size: 20px;
+    color: #2c3e50;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.author-name {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+.progress-bar-container {
+    margin-bottom: 10px;
+}
+
+.progress-text {
+    font-size: 14px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+    height: 8px;
+    margin-bottom: 10px;
+}
+
+.progress {
+    background-color: #16a085;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.pages-read {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+}
+
+.estimated-time {
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+/* Add New Book Progress Button */
+.add-book-progress {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.add-progress-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.add-progress-btn:hover {
+    background-color: #3498db;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .book-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .book-cover {
+        margin-bottom: 15px;
+    }
+
+    .book-info {
+        width: 100%;
+    }
+}

@@ -1,0 +1,95 @@
+/* Book Reviews Section Styling */
+.book-reviews-container {
+    padding: 30px;
+    background-color: #f2f2f2;
+    color: #2c3e50;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .book-reviews-container h2 {
+    font-size: 32px;
+    color: #34495e;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  
+  .book-reviews-container p {
+    font-size: 18px;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+  
+  /* Review Cards Section */
+  .review-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .review-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .review-header h3 {
+    font-size: 24px;
+    color: #16a085;
+    margin-bottom: 5px;
+  }
+  
+  .review-header p {
+    font-size: 16px;
+    color: #7f8c8d;
+  }
+  
+  /* Star Rating Section */
+  .review-rating {
+    margin-top: 10px;
+  }
+  
+  .star {
+    color: #f39c12; /* Orange for full stars */
+    font-size: 18px;
+  }
+  
+  .star-half {
+    color: #f39c12; /* Orange for half star */
+    font-size: 18px;
+  }
+  
+  .rating-text {
+    font-size: 16px;
+    color: #34495e;
+    margin-top: 5px;
+  }
+  
+  /* Review Text Section */
+  .review-text {
+    font-size: 16px;
+    color: #7f8c8d;
+    line-height: 1.6;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+  
+  /* Read More Button */
+  .read-more-btn {
+    background-color: #2980b9; /* Blue for the button */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .read-more-btn:hover {
+    background-color: #3498db; /* Lighter Blue on hover */
+  }
+  

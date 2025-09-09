@@ -1,0 +1,259 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    line-height: 1.6;
+  }
+  
+  /* About Us Section */
+  .about-us {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #007BFF, #00BFFF); /* Gradient background */
+    color: white;
+  }
+  
+  /* Container for Content */
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Company Introduction */
+  .intro {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  h1 {
+    font-size: 3em;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  p {
+    font-size: 1.2em;
+    color: #777;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 20px auto;
+  }
+  
+  /* Mission and Vision */
+  .mission-vision {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+  
+  .mission, .vision {
+    background-color: #f7f7f7;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 48%;
+  }
+  
+  .mission h2, .vision h2 {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .mission p, .vision p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  /* Values Section */
+  .values {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .values h2 {
+    font-size: 2.8em;
+    color: #333;
+    margin-bottom: 40px;
+  }
+  
+  .value {
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    margin: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .value:hover {
+    transform: translateY(-5px);
+  }
+  
+  .value h3 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .value p {
+    font-size: 1.1em;
+    color: #666;
+    line-height: 1.5;
+  }
+  
+  /* Team Section */
+  .team-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  
+  .team-member {
+    width: 30%;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .team-member:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+  }
+  
+  .team-photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+  }
+  
+  .team-member h3 {
+    font-size: 1.6em;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .team-member p {
+    font-size: 1.1em;
+    color: #777;
+    line-height: 1.5;
+  }
+  
+  /* History Section */
+  .history {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .history h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .history p {
+    font-size: 1.2em;
+    color: #777;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  /* Call to Action Section */
+  .cta {
+    text-align: center;
+    margin-top: 50px;
+  }
+  
+  .cta h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .cta p {
+    font-size: 1.2em;
+    color: #777;
+    margin-bottom: 30px;
+  }
+  
+  .cta-btn {
+    padding: 14px 28px;
+    font-size: 1.2em;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+  }
+  
+  .cta-btn:active {
+    transform: translateY(1px);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .container {
+      padding: 30px;
+    }
+  
+    h1 {
+      font-size: 2.5em;
+    }
+  
+    p {
+      font-size: 1em;
+    }
+  
+    .mission-vision {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .mission, .vision {
+      width: 80%;
+      margin-bottom: 30px;
+    }
+  
+    .team-section {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .team-member {
+      width: 80%;
+      margin-bottom: 30px;
+    }
+  
+    .value {
+      width: 80%;
+      margin-bottom: 30px;
+    }
+  }
+  

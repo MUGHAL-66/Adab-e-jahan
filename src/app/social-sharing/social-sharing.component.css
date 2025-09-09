@@ -1,0 +1,158 @@
+/* Social Sharing Container */
+.social-sharing-container {
+    padding: 40px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    color: #34495e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Header */
+.social-sharing-container h2 {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.social-sharing-container p {
+    font-size: 18px;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+/* Social Icons Styling */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 50%;
+    color: #2c3e50;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    width: 150px;
+}
+
+.social-icon:hover {
+    background-color: #2980b9;
+    color: white;
+}
+
+.social-icon:active {
+    background-color: #1abc9c;
+    transform: scale(0.95);
+}
+
+.social-icon i {
+    margin-right: 10px;
+}
+
+/* Share Form Styling */
+.share-form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.share-form h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.share-form textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    color: #34495e;
+    margin-bottom: 15px;
+    resize: vertical;
+}
+
+.share-button {
+    background-color: #16a085;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.share-button:hover {
+    background-color: #1abc9c;
+}
+
+.share-button:active {
+    background-color: #16a085;
+}
+
+/* Instructions Section */
+.instructions {
+    margin-bottom: 30px;
+}
+
+.instructions h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.instructions p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+/* Sharing Stats Section */
+.sharing-stats {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sharing-stats h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.sharing-stats p {
+    font-size: 18px;
+    color: #7f8c8d;
+    margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .social-icons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .social-icon {
+        margin: 10px;
+        width: 120px;
+    }
+
+    .share-form,
+    .sharing-stats {
+        width: 100%;
+    }
+}

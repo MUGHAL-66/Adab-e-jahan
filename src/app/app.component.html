@@ -1,0 +1,17 @@
+<nav>
+  <ul>
+    <li><a routerLink="/">Home</a></li>
+    <li><a routerLink="/services">Services</a></li>
+    <li><a routerLink="/about-us">About Us</a></li>
+    <li><a routerLink="/contact-us">Contact Us</a></li>
+    <li><a routerLink="/user-dashboard" routerLinkActive="active">User Dashboard</a></li> <!-- User Dashboard Link -->
+
+  </ul>
+
+  <!-- Profile link at the left -->
+  <div class="user-account-link">
+    <a routerLink="/user-account">👤</a> <!-- Profile emoji link -->
+  </div>
+</nav>
+
+<router-outlet></router-outlet> <!-- This is where the routed component will be displayed -->

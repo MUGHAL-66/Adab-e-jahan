@@ -1,0 +1,169 @@
+/* Subscription Management Container */
+.subscription-management-container {
+    padding: 30px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    color: #2c3e50;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .subscription-management-container h2 {
+    font-size: 32px;
+    color: #34495e;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  /* Subscription Info Section */
+  .subscription-info {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .plan-details h3 {
+    font-size: 24px;
+    color: #2980b9;
+  }
+  
+  .plan-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+  }
+  
+  .plan-status {
+    font-size: 18px;
+    color: #27ae60;
+  }
+  
+  .plan-price, .plan-renewal {
+    font-size: 18px;
+    color: #7f8c8d;
+  }
+  
+  /* Subscription Options Section */
+  .subscription-options {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .subscription-options h3 {
+    font-size: 24px;
+    color: #34495e;
+    margin-bottom: 20px;
+  }
+  
+  .plan-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .plan-option {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    width: calc(33% - 20px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .plan-option h4 {
+    font-size: 20px;
+    color: #2980b9;
+  }
+  
+  .plan-option p {
+    font-size: 18px;
+    color: #7f8c8d;
+    margin: 10px 0;
+  }
+  
+  .change-plan-btn {
+    background-color: #16a085;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .change-plan-btn:hover {
+    background-color: #1abc9c;
+  }
+  
+  /* Payment Methods Section */
+  .payment-methods {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  .payment-methods h3 {
+    font-size: 24px;
+    color: #34495e;
+    margin-bottom: 20px;
+  }
+  
+  .add-payment-btn {
+    background-color: #2980b9;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-payment-btn:hover {
+    background-color: #3498db;
+  }
+  
+  /* Cancellation Section */
+  .cancellation {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cancellation h3 {
+    font-size: 24px;
+    color: #e74c3c;
+    margin-bottom: 20px;
+  }
+  
+  .cancel-subscription-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .cancel-subscription-btn:hover {
+    background-color: #c0392b;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .plan-option {
+      width: 100%;
+    }
+  }
+  
